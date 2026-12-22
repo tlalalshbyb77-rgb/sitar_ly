@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>جاري التحويل | SITAR.LY</title>
+<meta name="robots" content="noindex, follow">
+<link rel="icon" href="images/favicon.ico" sizes="any">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<main class="page-404" id="main">
+  <div class="container">
+    <a class="brand" href="index.html" style="color:#fff"><img src="images/logo-mark-240.webp" srcset="images/logo-mark-240.webp 240w, images/logo-mark-360.webp 360w" sizes="120px" width="240" height="90" alt=""><small>SITAR.LY — راحة تبدأ من التفاصيل</small></a>
+    <h1>جاري تحويلك إلى صفحة الحل…</h1>
+    <p>إذا لم يتم التحويل تلقائياً، اختر الحل الذي تبحث عنه:</p>
+    <ul class="footer-list" style="align-items:center;margin-bottom:28px"><li><a href="medical.html">الستائر الطبية</a></li><li><a href="zebra.html">ستائر الزيبرا</a></li><li><a href="roller.html">ستائر الرول</a></li><li><a href="office.html">الستائر المكتبية</a></li><li><a href="blackout.html">ستائر البلاك أوت</a></li><li><a href="custom.html">حلول حسب الطلب</a></li></ul>
+    <div class="actions" style="justify-content:center"><a class="button button-orange" href="index.html">العودة للرئيسية</a></div>
+  </div>
+</main>
+<script>
+(function () {
+  var map = {"medical": "medical.html", "zebra": "zebra.html", "roller": "roller.html", "office": "office.html", "blackout": "blackout.html", "custom": "custom.html"};
+  var type = new URLSearchParams(window.location.search).get('type');
+  window.location.replace(map[type] || 'custom.html');
+})();
+</script>
+</body>
+</html>
