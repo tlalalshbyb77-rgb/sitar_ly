@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 170"><defs>
+<linearGradient id="fabric" x1="0" x2="1" y1="0" y2="0"><stop stop-color="#8fa7a9" stop-opacity=".65"/><stop offset=".32" stop-color="#e1e9e2" stop-opacity=".9"/><stop offset=".65" stop-color="#a6bdb9" stop-opacity=".75"/><stop offset="1" stop-color="#678c91" stop-opacity=".65"/></linearGradient>
+<linearGradient id="warm" x1="0" x2="1"><stop stop-color="#b48b71" stop-opacity=".7"/><stop offset=".4" stop-color="#f3d9bb" stop-opacity=".9"/><stop offset="1" stop-color="#b88d73" stop-opacity=".65"/></linearGradient>
+<linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#e4f3f3" stop-opacity=".65"/><stop offset="1" stop-color="#a3c4cb" stop-opacity=".24"/></linearGradient>
+</defs><g stroke="#66848a" stroke-linecap="round" stroke-linejoin="round">
+<path d="M58 39 Q150 17 267 35" fill="none" stroke-width="5" opacity=".7"/>
+<path d="M68 40 L68 50 M88 35 L88 46 M110 31 L110 43 M134 28 L134 40 M158 27 L158 39 M183 27 L183 39 M208 28 L208 40 M235 30 L235 42 M258 34 L258 46" stroke-width="2.5"/>
+<path d="M63 48 Q76 44 89 46 L89 127 Q75 135 62 129 Z" fill="url(#fabric)" stroke-opacity=".3"/>
+<path d="M89 46 Q101 41 114 43 L114 124 Q101 130 89 127 Z" fill="url(#fabric)" stroke-opacity=".3"/>
+<path d="M114 43 Q127 39 140 41 L140 119 Q127 126 114 124 Z" fill="url(#fabric)" stroke-opacity=".3"/>
+<path d="M220 41 Q232 39 243 43 L243 120 Q229 125 220 120 Z M243 43 Q255 42 268 46 L269 125 Q256 126 243 120 Z" fill="url(#fabric)" stroke-opacity=".3"/>
+<path d="M137 130 L153 113 Q163 109 177 114 L201 124 L247 124 Q257 125 258 135 L141 142 Z" fill="#d4e0de" stroke-width="2"/>
+<path d="M143 141 L143 155 M252 137 L252 154 M140 145 L255 141" stroke-width="3" opacity=".75"/>
+</g></svg>

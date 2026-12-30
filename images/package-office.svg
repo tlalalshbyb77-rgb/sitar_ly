@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 170"><defs>
+<linearGradient id="fabric" x1="0" x2="1" y1="0" y2="0"><stop stop-color="#8fa7a9" stop-opacity=".65"/><stop offset=".32" stop-color="#e1e9e2" stop-opacity=".9"/><stop offset=".65" stop-color="#a6bdb9" stop-opacity=".75"/><stop offset="1" stop-color="#678c91" stop-opacity=".65"/></linearGradient>
+<linearGradient id="warm" x1="0" x2="1"><stop stop-color="#b48b71" stop-opacity=".7"/><stop offset=".4" stop-color="#f3d9bb" stop-opacity=".9"/><stop offset="1" stop-color="#b88d73" stop-opacity=".65"/></linearGradient>
+<linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#e4f3f3" stop-opacity=".65"/><stop offset="1" stop-color="#a3c4cb" stop-opacity=".24"/></linearGradient>
+</defs><g stroke="#66848a" stroke-linejoin="round">
+<rect x="54" y="26" width="210" height="113" rx="9" fill="url(#glass)" stroke-opacity=".65" stroke-width="3"/>
+<path d="M124 29 V136 M194 29 V136" stroke-width="3" opacity=".6"/>
+<rect x="60" y="32" width="198" height="8" rx="4" fill="#87a0a2" stroke="none"/>
+<g fill="url(#fabric)" stroke="none">
+<rect x="62" y="44" width="194" height="10" rx="4"/><rect x="62" y="58" width="194" height="10" rx="4"/><rect x="62" y="72" width="194" height="10" rx="4"/><rect x="62" y="86" width="194" height="10" rx="4"/><rect x="62" y="100" width="194" height="10" rx="4"/>
+</g><path d="M253 42 V119" stroke-width="2" opacity=".65"/><circle cx="253" cy="121" r="3" fill="#87a0a2" stroke="none"/>
+</g></svg>
